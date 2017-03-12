@@ -1,3 +1,4 @@
+<img src="https://github.com/RxDave/SettingsSwitcher/wiki/Images/SettingsSwitcher.png" align="right" />
 * [Getting Started](#getting-started)
 * [Solution Settings](#solution-settings)
 * [Options](#options)
