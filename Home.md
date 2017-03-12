@@ -7,7 +7,7 @@
 There are a few different ways to use the Settings Switcher extension, but first you must: 
 
 1. [Download](https://marketplace.visualstudio.com/items?itemName=DaveSexton.VSSettingsSwitcherbyDaveSexton) and install the add-on for Visual Studio 2017.
-  1. Or [[Download|Releases/DaveSexton.SettingsSwitcher.1.3.vsix]] version 1.3 for Visual Studio 2012, 2013 and 2015.
+  1. [[Download|Releases/DaveSexton.SettingsSwitcher.1.3.vsix]] version 1.3 for Visual Studio 2012, 2013 and 2015.
 2. Make sure that the [[Settings Switcher toolbar|Toolbar]] is visible.
 
 Once you have the Settings Switcher toolbar available, choose any of the following common procedures: 
