@@ -8,7 +8,7 @@
 There are a few different ways to use the Settings Switcher extension, but first you must: 
 
 1. [Download](https://marketplace.visualstudio.com/items?itemName=DaveSexton.VSSettingsSwitcherbyDaveSexton) and install the add-on for Visual Studio 2017.
-  1. [[Download|Releases/DaveSexton.SettingsSwitcher.1.3.vsix]] and install version 1.3 for Visual Studio 2012, 2013 and 2015.
+   1. [[Download|Releases/DaveSexton.SettingsSwitcher.1.3.vsix]] and install version 1.3 for Visual Studio 2012, 2013 and 2015.
 2. Make sure that the [[Settings Switcher toolbar|Toolbar]] is visible.
 
 Once you have the Settings Switcher toolbar available, choose any of the following common procedures: 
@@ -28,7 +28,7 @@ Click the [[Images/Export Current Settings Button.png]] button at any time to ex
 ### ▶ Create a Solution Settings File
 1. Open an existing solution for which you want to associate specific settings.
 2. Click the [[Images/Export Solution Settings Button.png]] button to export the current settings into a new settings file, _Solution_Name.vssettings_. It will be placed next to the solution file, _Solution_Name.sln_, and added to the solution.
-  1. If the solution already has a settings file, then it will be replaced.
+   1. If the solution already has a settings file, then it will be replaced.
 3. Any time a solution with a solution settings file is opened, its associated settings are applied automatically.
 
 > **Tip:** Check the solution's settings file into source control to share it with other developers.
